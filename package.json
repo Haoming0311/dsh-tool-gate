@@ -1,0 +1,43 @@
+{
+  "name": "@hao0311/dsh-tool-gate",
+  "version": "0.1.6",
+  "description": "See what your tools cost in context, and fold the ones you never use. · 看清工具定义占了多少钱，把不用的折起来。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "context",
+    "token",
+    "tools",
+    "context-window"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haoming0311/dsh-tool-gate.git"
+  },
+  "homepage": "https://github.com/Haoming0311/dsh-tool-gate#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "bugs": {
+    "url": "https://github.com/Haoming0311/dsh-tool-gate/issues"
+  }
+}
