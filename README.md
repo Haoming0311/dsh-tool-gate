@@ -7,6 +7,8 @@
 [![dsh plugin](https://img.shields.io/badge/dsh-plugin-4B32C3)](https://awesome-dsh-plugin.com/p/Haoming0311/dsh-tool-gate/)
 
 
+> 中文完整说明见 [README.zh-CN.md](README.zh-CN.md)：看清工具定义占了多少上下文，把从不用的整组折掉。
+
 **See what your tools actually cost, and fold away the ones you never call.**
 
 A [DeepSeek Harness](https://github.com/deepseek-ai/dsh) plugin. One tool, `tool_gate`,
@@ -158,6 +160,10 @@ They should. The whole point is that the table is computed from **your** registr
 - It cannot fold a tool it cannot name: plugins that register tools late (after the first
   step) show up on the next `scan`.
 - It never folds itself, `run_code`, or the `core` group.
+
+## Feedback & Star
+
+If a tool group is misclassified or folding misbehaves, open an [issue](https://github.com/Haoming0311/dsh-tool-gate/issues). If it saved you context or time, a [⭐ Star](https://github.com/Haoming0311/dsh-tool-gate) helps others find it.
 
 ## License
 

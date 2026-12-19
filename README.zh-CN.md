@@ -134,6 +134,10 @@ dsh plugin add ./dsh-tool-gate --profile web
 - 叫不出名字的工具折不了：晚注册（第一步之后才出现）的插件，下一轮 `scan` 才看得到。
 - 它不折自己、不折 `run_code`、不折 `core`。
 
+## 反馈与 Star
+
+工具分组不对或折叠有异常，欢迎到 [Issues](https://github.com/Haoming0311/dsh-tool-gate/issues) 反馈；如果它帮到了你，点个 [⭐ Star](https://github.com/Haoming0311/dsh-tool-gate) 让更多人看到它。
+
 ## 许可证
 
 MIT
