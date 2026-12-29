@@ -138,6 +138,15 @@ Restart `dsh web` once (a newly added bundle is read at startup), then ask:
 
 or call it directly: `tool_gate action=scan`.
 
+## Catalog permission scan explained
+
+Catalog scan flags "write files / read files / environment variables": `index.js` reads `DSH_HOME` / `DSH_PLUGIN_USAGE_DIR` to locate local usage logs, reads statistics, and writes the confirmed fold allow-list to a local JSON file. No network calls, no API keys.
+
+## 目录权限扫描说明
+
+目录静态扫描标出「写文件 / 读文件 / 环境变量」：`index.js` 读取 `DSH_HOME` / `DSH_PLUGIN_USAGE_DIR` 定位本机用量日志，读取统计并把用户确认的折叠白名单写回本机 JSON；无网络请求、不读 API 密钥。
+
+
 ## Your numbers will differ from mine
 
 They should. The whole point is that the table is computed from **your** registry and
